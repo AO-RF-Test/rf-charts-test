@@ -1,0 +1,59 @@
+/* RF charts template, version 0 (test): page and chart styles.
+   Font: Source Sans 3 stands in for Adelle Sans, which has no web licence yet. */
+html { background: #fff; }
+body { margin: 0; background: #fff; color: #000; }
+
+.rf-chart {
+  font-family: "Source Sans 3", "Segoe UI", Arial, sans-serif;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 16px;
+  box-sizing: border-box;
+}
+.rf-chart *, .rf-chart *::before, .rf-chart *::after { box-sizing: border-box; }
+
+.rf-title { font-size: clamp(19px, 2.4vw, 24px); font-weight: 700; line-height: 1.25; margin: 0 0 6px; }
+.rf-subtitle { font-size: 16px; line-height: 1.4; color: #2d2d2d; margin: 0 0 14px; }
+
+/* Panels side by side where they fit (about 640px), stacked on phones */
+.rf-panels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 12px 28px;
+}
+.rf-panel { min-width: 0; }
+/* Panel titles: italic, RF grey, not bold. Reserved height keeps the plots level when one title wraps. */
+.rf-panel-title {
+  font-size: 16px; font-style: italic; font-weight: 400; color: #2d2d2d; line-height: 1.25;
+  margin: 0 0 4px; min-height: 2.5em;
+  display: flex; align-items: flex-end; justify-content: center; text-align: center;
+}
+.rf-plot { position: relative; }
+.rf-plot svg { display: block; overflow: visible; font-family: inherit; }
+
+.rf-tip {
+  position: absolute; display: none; pointer-events: none; z-index: 2;
+  background: #fff; border: 1px solid #a6a6a6; border-radius: 3px;
+  padding: 6px 8px; font-size: 14px; line-height: 1.35; white-space: nowrap;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+}
+
+.rf-notes { font-size: 14px; line-height: 1.45; color: #2d2d2d; margin-top: 12px; }
+.rf-notes p { margin: 0 0 4px; }
+.rf-downloads { font-size: 14px; margin-top: 8px; }
+.rf-downloads a { color: #00719a; }
+
+.rf-table { margin-top: 12px; font-size: 14px; }
+.rf-table summary { cursor: pointer; color: #00719a; font-weight: 600; padding: 6px 0; }
+.rf-table .rf-scroll { overflow-x: auto; }
+.rf-table table { border-collapse: collapse; margin-top: 6px; min-width: 100%; }
+.rf-table th, .rf-table td { padding: 4px 10px; border-bottom: 1px solid #d9d9d9; text-align: right; white-space: nowrap; }
+.rf-table th:first-child, .rf-table td:first-child { text-align: left; }
+.rf-table thead th { border-bottom: 2px solid #2d2d2d; }
+.rf-table caption { text-align: left; font-style: italic; color: #2d2d2d; padding: 8px 0 2px; }
+
+.rf-visually-hidden {
+  position: absolute !important; width: 1px; height: 1px; overflow: hidden;
+  clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap;
+}
+a:focus-visible, summary:focus-visible { outline: 2px solid #00719a; outline-offset: 2px; }

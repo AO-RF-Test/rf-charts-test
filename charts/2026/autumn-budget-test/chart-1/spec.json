@@ -1,0 +1,77 @@
+{
+  "id": "2026-autumn-budget-test-chart-1",
+  "template": "v0",
+  "title": "Before accounting for measures taken at the Budget, the OBR forecasted more borrowing and higher government debt than in March",
+  "subtitle": "Public sector net borrowing (left panel) and public sector net debt as a proportion of GDP (right panel): UK",
+  "notes": "Pre-measures forecasts have been derived by removing the impact of measures from the relevant post-measures forecasts. For public sector net debt, this is only possible up to 2030-31.",
+  "source": "RF analysis of OBR, Economic and fiscal outlook, March 2026 and October 2026.",
+  "description": "Two line charts comparing the OBR's March 2026 forecast with its October 2026 forecast before Budget measures, from 2025-26 to 2031-32. Public sector net borrowing is higher in the pre-measures forecast in every year, for example £126.9 billion against £115.5 billion in 2026-27. Public sector net debt as a proportion of GDP is higher in the pre-measures forecast in every year from 2026-27, peaking at 96.8 per cent in 2028-29 against 96.3 per cent in the March forecast.",
+
+  "provenance": {
+    "workbook": "Chart test 1 for claude.xlsx (copy in the researcher's Downloads folder; the published charts workbook should be named here)",
+    "sheet": "F1",
+    "cells": {
+      "categories": "A3:A9",
+      "panel 1, Mar 2026 final": "I3:I9 (March 2026 post-measures)",
+      "panel 1, Oct 2026 pre-measures": "H3:H9 (October 2026 pre-measures)",
+      "panel 2, Mar 2026 final": "L3:L9 (March 2026 post-measures)",
+      "panel 2, Oct 2026 pre-measures": "K3:K9 (October 2026 pre-measures)",
+      "subtitle": "U1",
+      "notes": "U15",
+      "source": "U16",
+      "title": "As published; not in the workbook",
+      "panel titles, axes, colours, line styles and label positions": "Copied from the two Excel charts on sheet F1"
+    },
+    "extracted": "Values read from the cells by Claude at full precision, 9 December 2026",
+    "approval": "Recorded in the pull request that added this file"
+  },
+
+  "categories": ["2025-26", "2026-27", "2027-28", "2028-29", "2029-30", "2030-31", "2031-32"],
+
+  "panels": [
+    {
+      "title": "Public sector net borrowing",
+      "valAxis": { "min": 50, "max": 150, "step": 25, "format": { "type": "gbp-bn", "dp": 1, "axisDp": 0 } },
+      "series": [
+        {
+          "name": "Mar 2026 final",
+          "colour": "rf-green",
+          "line": "solid",
+          "values": [132.73507575552568, 115.46142376564706, 96.4673679486571, 86.015633978935824, 63.403443423859862, 59.019911201378328, null]
+        },
+        {
+          "name": "Oct 2026 pre-measures",
+          "colour": "rf-red",
+          "line": "dashed",
+          "values": [134.28600000000048, 126.90660450518661, 104.96538341908841, 97.453551970240625, 76.417431717852836, 70.441669666884408, 77.607508156262142]
+        }
+      ],
+      "labels": [
+        { "series": 1, "text": ["Oct 2026", "pre-measures"], "x": 3.69, "y": 111, "align": "centre" },
+        { "series": 0, "text": ["Mar 2026 final"], "x": 1.43, "y": 64, "align": "left" }
+      ]
+    },
+    {
+      "title": "Public sector net debt (as a proportion of GDP)",
+      "valAxis": { "min": 0.93, "max": 0.97, "step": 0.01, "format": { "type": "percent", "dp": 1, "axisDp": 0 } },
+      "series": [
+        {
+          "name": "Mar 2026 final",
+          "colour": "rf-green",
+          "line": "solid",
+          "values": [0.943099037091431, 0.94814986560941894, 0.957387080279052, 0.962810686661722, 0.96065091041270312, 0.95050964300041951, null]
+        },
+        {
+          "name": "Oct 2026 pre-measures",
+          "colour": "rf-red",
+          "line": "dashed",
+          "values": [0.93101745884432541, 0.95313918379032248, 0.96280978561824926, 0.96759915880031488, 0.96583755850167907, 0.95771648431964951, null]
+        }
+      ],
+      "labels": [
+        { "series": 0, "text": ["Mar 2026 final"], "x": 3.16, "y": 0.9459, "align": "left" },
+        { "series": 1, "text": ["Oct 2026", "pre-measures"], "x": 5.35, "y": 0.965, "align": "centre" }
+      ]
+    }
+  ]
+}

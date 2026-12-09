@@ -3,7 +3,7 @@
   "template": "v0",
   "title": "Before accounting for measures taken at the Budget, the OBR forecasted more borrowing and higher government debt than in March",
   "subtitle": "Public sector net borrowing (left panel) and public sector net debt as a proportion of GDP (right panel): UK",
-  "notes": "Pre-measures forecasts have been derived by removing the impact of measures from the relevant post-measures forecasts. For public sector net debt, this is only possible up to 2030-31.",
+  "notes": "Mar 2026 final is the OBR's March 2026 forecast. Oct 2026 pre-measures is the OBR's October 2026 forecast with the impact of Budget measures removed. For public sector net debt, this is only possible up to 2030-31.",
   "source": "RF analysis of OBR, Economic and fiscal outlook, March 2026 and October 2026.",
   "description": "Two line charts comparing the OBR's March 2026 forecast with its October 2026 forecast before Budget measures, from 2025-26 to 2031-32. Public sector net borrowing is higher in the pre-measures forecast in every year, for example £126.9 billion against £115.5 billion in 2026-27. Public sector net debt as a proportion of GDP is higher in the pre-measures forecast in every year from 2026-27, peaking at 96.8 per cent in 2028-29 against 96.3 per cent in the March forecast.",
 
@@ -17,7 +17,7 @@
       "panel 2, Mar 2026 final": "L3:L9 (March 2026 post-measures)",
       "panel 2, Oct 2026 pre-measures": "K3:K9 (October 2026 pre-measures)",
       "subtitle": "U1",
-      "notes": "U15",
+      "notes": "U15, amended after publication to define the series names",
       "source": "U16",
       "title": "As published; not in the workbook",
       "panel titles, axes, colours, line styles and label positions": "Copied from the two Excel charts on sheet F1"
